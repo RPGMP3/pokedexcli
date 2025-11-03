@@ -1,0 +1,13 @@
+# Binaries
+pokedexcli
+*.exe
+*.out
+*.wasm
+
+# Logs
+*.log
+
+# IDE / editor stuff
+.vscode/
+.idea/
+
